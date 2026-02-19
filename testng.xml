@@ -1,0 +1,14 @@
+<suite name = "Freshers Para Suite">
+
+<parameter name="browser" value="chrome"/>
+<parameter name="env" value="test"/>
+
+<test name ="ProjectTest2_Parameters">
+<classes>
+
+<class name ="demo.ProjectTest2_Parameters"/>
+
+</classes>
+
+</test>
+</suite>
